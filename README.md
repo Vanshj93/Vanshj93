@@ -1,11 +1,9 @@
 
+
 <div align="center">
 
-# Vansh Jain.
+<img src="./banner.png" alt="Vansh Jain - Developer Profile" width="100%">
 
-**MCA Student | Aspiring IT Professional**
-
-`LEARN` · `BUILD` · `EVOLVE`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vansh-jain-540b7a209/)
 
