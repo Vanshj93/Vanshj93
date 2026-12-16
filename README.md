@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./banner.png" alt="Vansh Jain - Developer Profile" width="100%">
+<img src="./Vansh%20Jain%20Developer%20Profile%20Banner.png" alt="Vansh Jain - Developer Profile" width="100%">
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vansh-jain-540b7a209/)
